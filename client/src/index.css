@@ -1,0 +1,60 @@
+:root {
+  --bg-1: #fbf9f7;
+  --bg-2: #f6f7fb;
+  --card-bg: #ffffff;
+  --muted: #6b6b6b;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  font-family:
+    'Poppins',
+    system-ui,
+    -apple-system,
+    'Segoe UI',
+    Roboto,
+    'Helvetica Neue',
+    Arial;
+  background: linear-gradient(180deg, var(--bg-1) 0%, var(--bg-2) 100%);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.MuiPaper-root {
+  background: var(--card-bg) !important;
+  border-radius: 14px !important;
+  box-shadow: 0 6px 18px rgba(25, 25, 25, 0.06) !important;
+}
+
+.MuiAppBar-root {
+  background: linear-gradient(
+    90deg,
+    rgba(1, 87, 155, 0.95),
+    rgba(0, 150, 136, 0.95)
+  ) !important;
+  box-shadow: 0 6px 18px rgba(1, 87, 155, 0.12) !important;
+}
+
+.MuiButton-root {
+  border-radius: 10px !important;
+  text-transform: none !important;
+}
+
+.header-title {
+  font-weight: 600;
+}
+
+.card-snippet {
+  color: var(--muted);
+}
+
+.drag-area {
+  transition:
+    background-color 0.18s ease,
+    transform 0.08s ease;
+}
+.drag-area:hover {
+  transform: translateY(-2px);
+}
